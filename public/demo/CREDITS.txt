@@ -1,0 +1,18 @@
+Sample photos from Wikimedia Commons, used under the licence shown. Replace them with photos of your own tanks before going live.
+
+clownfish.jpg  "Common clownfish" by Janderk, public domain
+  https://commons.wikimedia.org/wiki/File:Common_clownfish.jpg
+blue-tang.jpg  "Blue tang (Paracanthurus hepatus) 02" by Tewy, CC BY 2.5
+  https://commons.wikimedia.org/wiki/File:Blue_tang_(Paracanthurus_hepatus)_02.jpg
+angelfish.jpg  "Pterophyllum scalare A742576" by Rjcastillo, CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Pterophyllum_scalare_A742576.jpg
+goldfish.jpg  "Giant Oranda Goldfish" by Michelle Jo, CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Giant_Oranda_Goldfish.jpg
+betta.jpg  "Male Betta" by ivabalk, CC0
+  https://commons.wikimedia.org/wiki/File:Male_Betta_-34245661920.jpg
+guppy.jpg  "Poecilia reticulata - Guppy, male, cobra-green morph (cropped)" by 5snake5, CC0
+  https://commons.wikimedia.org/wiki/File:Poecilia_reticulata_-_Guppy,_male,_cobra-green_morph_(cropped).jpg
+neon-tetra.jpg  "Paracheirodon innesi neon tetra" by SOK, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Paracheirodon_innesi_neon_tetra.jpg
+platy.jpg  "Rainbow wag platy" by Marrabbio2, CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Rainbow_wag_platy.jpg
